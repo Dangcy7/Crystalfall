@@ -1,6 +1,8 @@
-# Caravanas
+# Mod independiente de caravanas
 
 ## 1. Visión general
+
+El sistema de caravanas se desarrollará como un mod separado de Crystalfall. Debe poder instalarse y funcionar independientemente, sin necesitar el mod Crystalfall. Este documento define el comportamiento propio de ese mod y los puntos de integración opcional con el modpack.
 
 Las caravanas serán grupos de viajeros y comerciantes que recorrerán el mundo y visitarán ocasionalmente la ciudad.
 
@@ -166,7 +168,15 @@ Estas actividades quedan fuera del alcance inicial del sistema de encargos y se 
 
 Los encuentros espontáneos con caravanas podrán existir independientemente de estos encargos.
 
-## 8. Principios de diseño
+## 8. Independencia e integración con Crystalfall
+
+El mod de caravanas administra sus propios datos y ciclo de vida: aparición, integrantes, desplazamiento, mercancías, presupuesto, condiciones comerciales, encuentros y desaparición. Crystalfall no debe controlar ni almacenar directamente estos estados.
+
+La integración con Crystalfall será opcional. Si se incorpora, deberá limitarse a los intercambios necesarios, por ejemplo, ejecutar o comunicar transacciones comerciales válidas y notificar compras que deban contribuir a la prosperidad global. La ausencia de Crystalfall no debe impedir que el mod de caravanas funcione con su propia lógica comercial.
+
+No se conservará una relación comercial permanente con una caravana ni un historial entre apariciones. Los encargos del gremio relacionados con caravanas también serán una integración futura, no un requisito para el funcionamiento independiente del mod.
+
+## 9. Principios de diseño
 
 - Las caravanas deben aportar variedad comercial.
 - Sus mercancías deben ofrecer oportunidades que no existan habitualmente en la ciudad.
@@ -176,7 +186,7 @@ Los encuentros espontáneos con caravanas podrán existir independientemente de 
 - Sus capacidades económicas serán superiores o inferiores según el tipo de grupo.
 - Se priorizará una implementación sencilla mediante mods existentes y configuración antes de desarrollar sistemas propios.
 
-## 9. Aspectos pendientes
+## 10. Aspectos pendientes
 
 Los siguientes elementos todavía necesitan definición o investigación:
 

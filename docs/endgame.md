@@ -99,9 +99,7 @@ Si el jefe consigue llegar al punto de pérdida (la ubicación del antiguo crist
 
 El mundo no será eliminado automáticamente después de la derrota. Sus archivos, construcciones e información de campaña se conservarán.
 
-Después de una derrota, los jugadores normales podrán entrar únicamente en un modo de observación, sin continuar la campaña ni modificar el mundo. Se contempla un acceso administrativo separado para mantenimiento, inspección o recuperación. La solución técnica concreta deberá investigarse y probarse en Forge y en los entornos de servidor y mundo individual.
-
-La derrota debe persistir aunque el servidor se cierre o reinicie. No se permitirá eludir el bloqueo normal simplemente reconectándose con otro personaje.
+Después de una derrota, los jugadores normales podrán entrar únicamente en un modo de observación, sin continuar la campaña ni modificar el mundo. Se contempla un acceso administrativo separado para mantenimiento, inspección o recuperación. La solución técnica concreta deberá investigarse y probarse en Forge, tanto en servidor como en mundo individual. El bloqueo deberá persistir tras cerrar o reiniciar el mundo y no podrá eludirse simplemente reconectándose con otro personaje.
 
 ## 8. Principios de diseño
 
@@ -126,11 +124,13 @@ La derrota debe persistir aunque el servidor se cierre o reinicie. No se permiti
 - Bloqueo técnico del mundo después de la derrota.
 - Presentación del resultado final de la campaña.
 
-## 10. Criterios de estado y persistencia
+## 10. Persistencia y estado del evento
 
-El estado del final de campaña debe mantenerse mínimo y evitar indicadores duplicados. El tiempo restante del cristal es el dato canónico durante la campaña; al llegar a cero, el cristal se considera destruido y comienza el colapso. La fase actual del evento debe poder recuperarse tras cerrar el mundo. El jefe final conserva su propio estado de entidad (vida y posición); la victoria se determina cuando su vida llega a cero y la derrota cuando alcanza el punto de pérdida. No se crearán contadores o banderas redundantes si pueden derivarse de esos estados, salvo que las pruebas técnicas demuestren que hace falta un marcador persistente para impedir repetir el resultado o eludir el bloqueo.
+El tiempo restante del mundo es el dato canónico durante la campaña. Al llegar a cero, el cristal se considera destruido y comienza el colapso. La fase actual del evento debe poder recuperarse tras cerrar el mundo.
 
-Después de la victoria, el mundo sigue siendo jugable por decisión de los jugadores. Después de la derrota, el mundo se conserva y el acceso normal pasa a modo de observación; el acceso administrativo queda reservado para mantenimiento. La implementación de estas restricciones es un asunto técnico pendiente, no una característica ya implementada.
+El jefe final conserva su estado de entidad mediante Minecraft. La victoria se determina cuando su vida llega a cero antes de alcanzar el punto de pérdida; la derrota ocurre cuando alcanza ese punto. No se crearán contadores o banderas redundantes si pueden derivarse de esos estados, salvo que las pruebas técnicas demuestren que hace falta un marcador persistente para impedir repetir el resultado o eludir el bloqueo.
+
+La victoria permite continuar jugando. La derrota conserva el mundo y limita el acceso normal al modo de observación. El acceso administrativo queda reservado para mantenimiento, inspección o recuperación. Estas restricciones son decisiones de diseño pendientes de implementación y pruebas, no características ya disponibles.
 
 ## 11. Aspectos pendientes añadidos
 

@@ -8,7 +8,7 @@ Su objetivo principal será alcanzar y destruir el cristal situado en el centro 
 
 Este sistema busca convertir la defensa de la ciudad en una actividad importante durante toda la campaña, dando utilidad a las construcciones defensivas, los NPC, las caravanas y la cooperación entre jugadores.
 
-La dificultad de cada raid dependerá de la etapa global de la campaña en el momento en que comienza.
+La dificultad de cada raid queda fijada por la etapa global de la campaña en el momento en que aparece. Si la campaña avanza mientras la raid sigue activa, no se reajustan sus enemigos, estadísticas ni recompensas. Las raids nuevas utilizan la etapa global vigente al aparecer.
 
 ## 2. Anuncio y preparación
 
@@ -108,7 +108,7 @@ Las posibilidades de mejora de las defensas todavía no están definidas.
 
 ## 7. Dificultad y progresión
 
-La dificultad de cada raid estará determinada por la etapa actual del mundo.
+La dificultad de cada raid queda fijada por la etapa global del mundo en el momento de su aparición. Las raids activas conservan esa dificultad hasta terminar, aunque la campaña avance; las nuevas raids utilizan la etapa vigente al aparecer.
 
 En las primeras etapas aparecerán grupos relativamente sencillos.
 
@@ -136,22 +136,13 @@ Los habitantes y establecimientos de la ciudad podrán verse afectados por las i
 
 El comportamiento exacto de los NPC durante una raid y las consecuencias de sus posibles pérdidas quedan pendientes.
 
-## 9. Condiciones de victoria y derrota
+## 9. Resolución de una raid
 
-La defensa tendrá dos resultados principales:
+Una raid termina cuando ya no quedan entidades asociadas, ya sea porque fueron derrotadas, eliminadas o se rindieron conforme a la regla de rendición.
 
-**Victoria**
-- Los invasores son derrotados.
-- El cristal no recibe daño.
-- No se pierde tiempo restante del mundo.
+Los golpes que el cristal haya recibido durante la incursión reducen el tiempo restante del mundo de forma permanente; terminar la raid no restaura ese tiempo.
 
-**Daño al cristal**
-- Los invasores consiguen alcanzar y dañar el cristal.
-- Se reduce el tiempo restante del mundo.
-- Los jugadores todavía pueden detener la incursión antes de que el cristal sea destruido.
-
-**Destrucción del cristal**
-- Si los invasores destruyen el cristal, comienza el evento final del mundo.
+Si el tiempo restante llega a cero, el cristal se considera destruido y comienza el colapso descrito en `endgame.md`. La derrota de los invasores no inicia por sí misma el colapso si todavía queda tiempo.
 
 ## 10. Principios de diseño
 
@@ -198,8 +189,3 @@ Los datos de una raid se conservan mientras esté activa y se eliminan al finali
 
 El mundo se pausa cuando no hay jugadores conectados: no avanzan raids, temporizadores ni otros eventos. Al volver a entrar un jugador, continúan desde el estado anterior. Si los chunks de una zona se descargan, las entidades dejan de simularse y continúan cuando los chunks vuelven a cargarse; se aprovechará la persistencia normal de Minecraft en lugar de crear una simulación paralela de enemigos fuera de los chunks cargados.
 
-## 14. Aspectos pendientes añadidos
-
-- Equivalencia entre daño real recibido por el cristal y tiempo restante perdido.
-- Duración del periodo de rendición y regla exacta de reinicio del temporizador.
-- Detalles de identificación y seguimiento de entidades asociadas a cada raid.

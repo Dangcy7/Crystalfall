@@ -1,10 +1,10 @@
-# Modpack-2026
+# Crystalfall: The Last Bastion
 
 ![Crystalfall: The Last Bastion](assets/branding/logo.png)
 
 ### Un RPG en Minecraft con un mundo vivo.
 
-Modpack-2026 es un proyecto de modpack cooperativo para **Minecraft 1.20.1 Forge**. Busca crear una aventura RPG con exploración, combate, progresión, profesiones, economía y una ciudad central que evoluciona junto a los jugadores.
+Crystalfall: The Last Bastion es un proyecto de modpack cooperativo para **Minecraft 1.20.1 Forge**. Busca crear una aventura RPG con exploración, combate, progresión, profesiones, economía y una ciudad central que evoluciona junto a los jugadores.
 
 El mundo estará organizado alrededor de una campaña con desafíos y desbloqueos compartidos, sin perder la libertad de explorar y descubrir sus secretos.
 
@@ -38,11 +38,13 @@ Las decisiones y el diseño de los sistemas se encuentran en la carpeta [`docs/`
 | [Caravanas](docs/caravans.md) | Comerciantes y encuentros itinerantes. |
 | [Raids](docs/raids.md) | Ataques contra la ciudad. |
 | [Endgame](docs/endgame.md) | Acontecimiento final de campaña. |
+| [Datos individuales](docs/player-data.md) | Información persistente propia de cada jugador. |
+| [Datos del mundo](docs/world-data.md) | Hitos, ciudad, parcelas, raids y estado compartido de campaña. |
 | [Equipamiento](docs/equipment.md) | Rarezas, armas, armaduras y reforja. |
 
 ## Estado del proyecto
 
-Actualmente el proyecto se encuentra en su etapa de diseño y planificación. Los sistemas se implementarán gradualmente, priorizando la estabilidad, el rendimiento y la experiencia cooperativa.
+Actualmente el proyecto se encuentra en su etapa de diseño y planificación. La documentación distingue las decisiones confirmadas de los aspectos pendientes de balance, investigación o implementación. Los sistemas se implementarán gradualmente, priorizando la estabilidad, el rendimiento y la experiencia cooperativa.
 
 ## Tecnología
 

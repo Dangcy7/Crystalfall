@@ -184,7 +184,7 @@ No se conservará una relación comercial permanente con una caravana ni un hist
 - Deben formar parte físicamente del mundo.
 - Podrán sufrir consecuencias reales de los acontecimientos que ocurran durante sus viajes.
 - Sus capacidades económicas serán superiores o inferiores según el tipo de grupo.
-- Se priorizará una implementación sencilla mediante mods existentes y configuración antes de desarrollar sistemas propios.
+- El sistema se desarrollará como un mod independiente. Se podrán reutilizar bibliotecas o componentes compatibles cuando aporten valor, sin convertir a Crystalfall en una dependencia.
 
 ## 10. Aspectos pendientes
 

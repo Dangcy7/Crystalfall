@@ -1,0 +1,145 @@
+# Raids y defensa de la ciudad
+
+## 1. Visión general
+
+Las raids serán incursiones de fuerzas hostiles que intentarán atacar la ciudad central.
+
+Su objetivo principal será alcanzar y destruir el cristal situado en el centro de la ciudad.
+
+Este sistema busca convertir la defensa de la ciudad en una actividad importante durante toda la campaña, dando utilidad a las construcciones defensivas, los NPC, las caravanas y la cooperación entre jugadores.
+
+Las raids aumentarán progresivamente su dificultad conforme avance la campaña.
+
+## 2. Anuncio y preparación
+
+Las incursiones no aparecerán de manera completamente inesperada.
+
+Antes de cada raid, los jugadores recibirán un aviso de que se ha detectado una fuerza hostil acercándose a la ciudad.
+
+Esto permitirá:
+
+- Preparar las defensas.
+- Organizar a los jugadores.
+- Reparar o reforzar estructuras.
+- Preparar equipamiento y suministros.
+- Decidir cómo enfrentar a los invasores.
+
+El tiempo de preparación y la frecuencia de las incursiones quedan pendientes.
+
+## 3. Aparición de los enemigos
+
+Los enemigos aparecerán a cierta distancia de la ciudad.
+
+Nunca deberán aparecer directamente junto al cristal central.
+
+Esto permitirá que los jugadores puedan salir a interceptarlos antes de que alcancen las murallas.
+
+Los enemigos avanzarán físicamente hacia el centro de la ciudad, donde se encuentra su objetivo.
+
+La raid no consistirá únicamente en eliminar enemigos que aparecen alrededor de los jugadores: los invasores deberán desplazarse y representar una amenaza real para la ciudad.
+
+## 4. Objetivo de los invasores
+
+El objetivo de las fuerzas hostiles será alcanzar y dañar el cristal central.
+
+El cristal tendrá una gran cantidad de vida, pero podrá recibir daño de manera normal.
+
+No contará con una barrera invulnerable ni dependerá de una protección física propia para evitar los ataques.
+
+Cada vez que los enemigos consigan dañarlo, se reducirá el tiempo restante del mundo.
+
+Si una incursión es detenida antes de que los enemigos dañen el cristal, no se perderá tiempo restante.
+
+Si los enemigos consiguen destruirlo, comenzará el evento final del mundo, documentado en `endgame.md`.
+
+Los jugadores también podrán destruir voluntariamente el cristal cuando quieran iniciar el desenlace de la campaña.
+
+## 5. Defensas de la ciudad
+
+La ciudad podrá contar con construcciones destinadas a detener o retrasar a los invasores.
+
+Entre las posibilidades contempladas se encuentran:
+
+- Murallas.
+- Puertas reforzadas.
+- Torres defensivas.
+- Ballestas.
+- Trampas.
+- Barricadas.
+- Otros mecanismos de defensa.
+
+Las defensas se situarán principalmente en las puertas y los alrededores de la ciudad.
+
+Su función será dificultar el avance de los enemigos y dar tiempo a los jugadores para intervenir.
+
+Las posibilidades de mejora de las defensas todavía no están definidas.
+
+## 6. Dificultad y progresión
+
+Las incursiones aumentarán su dificultad conforme avance la campaña.
+
+En las primeras etapas aparecerán grupos relativamente sencillos.
+
+En etapas posteriores podrán aparecer enemigos más peligrosos, capaces de superar las defensas habituales.
+
+Se contempla incorporar:
+
+- Enemigos especializados.
+- Unidades capaces de destruir defensas.
+- Oleadas más numerosas.
+- Enemigos con funciones específicas.
+- Jefes que lideren determinadas incursiones.
+
+Los tipos de enemigos, sus habilidades y sus estadísticas quedan pendientes de diseño.
+
+## 7. Participación de caravanas y habitantes
+
+Las caravanas que se encuentren en la ciudad durante una raid podrán participar en su defensa.
+
+Podrán luchar junto a los jugadores y también sufrir pérdidas si los invasores consiguen alcanzarlas.
+
+Los habitantes y establecimientos de la ciudad podrán verse afectados por las incursiones.
+
+El comportamiento exacto de los NPC durante una raid y las consecuencias de sus posibles pérdidas quedan pendientes.
+
+## 8. Condiciones de victoria y derrota
+
+La defensa tendrá dos resultados principales:
+
+**Victoria**
+- Los invasores son derrotados.
+- El cristal no recibe daño.
+- No se pierde tiempo restante del mundo.
+
+**Derrota parcial**
+- Los invasores consiguen alcanzar y dañar el cristal.
+- Se reduce el tiempo restante del mundo.
+- Los jugadores pueden detener la incursión antes de que el cristal sea destruido.
+
+**Destrucción del cristal**
+- Si los invasores destruyen el cristal, comienza el evento final del mundo.
+
+## 9. Principios de diseño
+
+- Las raids deben ser anunciadas y permitir preparación.
+- Los enemigos deben aparecer a una distancia suficiente de la ciudad.
+- Los invasores deben avanzar físicamente hacia el cristal.
+- La defensa debe permitir intervención tanto dentro como fuera de las murallas.
+- Las construcciones defensivas deben tener una utilidad real.
+- La dificultad debe aumentar con la progresión.
+- Las caravanas y los habitantes deben poder participar en los acontecimientos.
+- Las incursiones deben representar una amenaza real sin convertirse en un evento inevitablemente frustrante.
+
+## 10. Aspectos pendientes
+
+- Frecuencia de las incursiones.
+- Tiempo de preparación.
+- Cantidad y composición de los enemigos.
+- Tipos y habilidades de unidades invasoras.
+- Estadísticas y resistencia de los enemigos.
+- Daño que pueden causar al cristal.
+- Cantidad de tiempo que se pierde por cada daño.
+- Sistema de construcción y mejora de defensas.
+- Comportamiento de los NPC durante las incursiones.
+- Consecuencias de las pérdidas de habitantes y caravanas.
+- Compatibilidad con los mods de combate, estructuras y entidades.

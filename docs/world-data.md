@@ -22,7 +22,6 @@ Ejemplos:
 - Desbloqueo del Nether y del Netherite.
 - Hitos de jefes y objetos especiales que habilitan etapas posteriores.
 - Activación global del acceso al End.
-- Inicio del colapso.
 
 La etapa global se calcula a partir de estos hitos. No se guardará un contador de etapa independiente que duplique esa información.
 

@@ -143,3 +143,32 @@ La defensa tendrá dos resultados principales:
 - Comportamiento de los NPC durante las incursiones.
 - Consecuencias de las pérdidas de habitantes y caravanas.
 - Compatibilidad con los mods de combate, estructuras y entidades.
+
+### Aparición y simultaneidad de raids
+
+Las raids pueden ocurrir desde las primeras etapas de la campaña. Su aparición será aleatoria y no dependerá de un calendario fijo.
+
+**Primera raid**
+- Si todavía no ocurrió ninguna raid, la derrota del primer jefe de hierro activa obligatoriamente el anuncio de la primera.
+- Esta primera raid sirve también como introducción al sistema: se explicará a los jugadores que la ciudad y el cristal estarán expuestos a futuros ataques.
+- La primera raid será un evento real y podrá dañar o destruir el cristal.
+
+**Raids posteriores**
+- Después de la primera raid, las siguientes aparecerán de forma aleatoria.
+- No existe un periodo de descanso obligatorio entre raids.
+- Puede comenzar una nueva raid aunque otra siga activa.
+- Cada raid conserva la dificultad correspondiente a la etapa actual de la campaña.
+- La coincidencia de varias raids no aumenta automáticamente la fuerza de cada una.
+
+**Independencia de eventos**
+- Las raids y las caravanas funcionan mediante sistemas de aparición independientes.
+- La presencia de una raid no impide la llegada de caravanas, y viceversa.
+- Puede haber varias caravanas de distintos tipos al mismo tiempo.
+- Pueden coincidir varias raids y caravanas.
+- Los eventos activos no bloquean automáticamente la aparición de otros.
+
+**Eventos especiales futuros**
+- Se contempla incorporar acontecimientos especiales con probabilidades de aparición más bajas.
+- Estos eventos no forman parte de las reglas iniciales y se diseñarán posteriormente.
+
+Las probabilidades, intervalos de aparición y límites técnicos de entidades quedan pendientes de implementación y pruebas de rendimiento.

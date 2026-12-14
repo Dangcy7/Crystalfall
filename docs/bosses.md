@@ -2,7 +2,7 @@
 
 ## 1. Objetivo
 
-Las mazmorras y los jefes constituyen uno de los principales mecanismos de progresión de Modpack-2026.
+Las mazmorras y los jefes constituyen uno de los principales mecanismos de progresión de Crystalfall.
 
 Su función no es solamente ofrecer desafíos de combate, sino también desbloquear materiales, dimensiones y nuevas posibilidades para todos los jugadores.
 

@@ -83,7 +83,7 @@ Las existencias y el presupuesto se repondrán completamente y de golpe. Todos l
 
 ### Caravanas
 
-Las caravanas pueden ofrecer mercancías y condiciones comerciales que difieren entre una caravana y otra, con preferencias según su especialidad. Estas condiciones no fluctuarán dinámicamente durante la existencia de una caravana. Podrán comprar determinadas categorías de objetos en mayores cantidades. Sus presupuestos serán superiores a los de los comerciantes habituales de la ciudad y podrán ofrecer mejores precios de forma moderada.
+Las caravanas pueden ofrecer mercancías y condiciones comerciales que difieren entre una caravana y otra, con preferencias según su especialidad. Estas condiciones no fluctuarán dinámicamente durante la existencia de una caravana. Podrán comprar determinadas categorías de objetos en mayores cantidades. Sus presupuestos podrán ser superiores o inferiores a los de los comerciantes habituales de la ciudad, según el tipo de caravana. También podrán ofrecer mejores precios de forma moderada.
 
 Las caravanas no repondrán sus existencias ni su presupuesto.
 
@@ -226,7 +226,7 @@ La economía seguirá estos principios:
 - Los precios base de los objetos no cambiarán según la etapa.
 - Los comerciantes de ciudad tendrán catálogos fijos y especializados, con existencias y presupuestos limitados e independientes.
 - Los comerciantes de ciudad compartirán un intervalo fijo de reposición completa.
-- Las caravanas tendrán presupuestos superiores y podrán ofrecer mejores precios moderados, sin reposición de existencias ni presupuesto.
+- Las caravanas tendrán presupuestos variables según el tipo de grupo y podrán ofrecer mejores precios moderados, sin reposición de existencias ni presupuesto.
 - Los descuentos por relación comercial dependerán de las ventas acumuladas de cada jugador con cada comerciante.
 - La prosperidad global solo servirá para alcanzar umbrales que permitan atraer NPC.
 - Los servicios podrán requerir dinero, materiales o ambos.

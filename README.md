@@ -1,10 +1,16 @@
 # Modpack-2026
 
+![Crystalfall: The Last Bastion](assets/branding/logo.png)
+
 ### Un RPG en Minecraft con un mundo vivo.
 
 Modpack-2026 es un proyecto de modpack cooperativo para **Minecraft 1.20.1 Forge**. Busca crear una aventura RPG con exploración, combate, progresión, profesiones, economía y una ciudad central que evoluciona junto a los jugadores.
 
 El mundo estará organizado alrededor de una campaña con desafíos y desbloqueos compartidos, sin perder la libertad de explorar y descubrir sus secretos.
+
+## Presentación visual
+
+![Portada de Crystalfall](assets/branding/cover.png)
 
 ## Características principales
 

@@ -1,0 +1,16 @@
+Crystalfall branding assets
+
+assets/branding/icon.png
+  Square 256x256 PNG icon.
+
+assets/branding/logo.png
+  Full logo concept: CRYSTALFALL — THE LAST BASTION.
+
+assets/branding/cover.png
+  Main cover concept: the Crystalfall world and fortress at night.
+
+mod/src/main/resources/logo.png
+  Copy of the square icon for the Forge mod metadata.
+
+These are approved visual direction assets/concepts. Integrate them into the
+main repository only after reviewing the files and approving the Codex plan.

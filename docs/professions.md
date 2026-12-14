@@ -140,15 +140,11 @@ Especialista en animales y compañeros que pueden ayudar durante la aventura.
 
 ### Mecánica principal
 
-El domador podrá vincular un perro compañero que acompañará al jugador.
+El Domador tendrá acceso a un sistema de animales compañeros vinculados y domesticables. La especie inicial, la cantidad de compañeros, la posibilidad de cambiar de compañero y las opciones de evolución o mejora todavía no están decididas.
 
-El compañero tendrá una mecánica especial de supervivencia:
+Se contempla que un compañero pueda quedar incapacitado temporalmente en lugar de morir definitivamente, pero esta regla también deberá contrastarse con las posibilidades de los mods candidatos.
 
-- No morirá definitivamente.
-- Si recibe demasiado daño, quedará dormido temporalmente.
-- Podrá recuperarse después de un periodo determinado.
-
-También podrá obtener mejores capacidades al domar animales.
+El sistema queda pendiente de investigación de mods y balance. No se asume que el compañero deba ser el perro vanilla de Minecraft.
 
 ### Utilidad
 
@@ -161,7 +157,7 @@ Los animales podrán ofrecer apoyo en diferentes actividades, como:
 - Rastreo.
 - Acompañamiento durante expediciones.
 
-Las funciones exactas de cada animal todavía deben definirse.
+Las funciones exactas de cada animal todavía deben definirse. Los compañeros no deben convertir al Domador en una profesión desproporcionadamente poderosa por el simple hecho de causar más daño. Se estudiarán roles complementarios —por ejemplo, combate, defensa, exploración, apoyo y utilidad— para que un animal distinto no sea simplemente una mejora lineal de otro. Ningún compañero deberá ser indispensable para progresar.
 
 ## 8. Artesano
 
@@ -226,6 +222,8 @@ Las profesiones también deben integrarse con el resto de sistemas:
 - Obtención y aprendizaje de cultivos especiales.
 - Efectos y duración de las comidas.
 - Capacidades y límites comerciales del comerciante.
+- Investigación de mods de domesticación, vinculación, entrenamiento, cambio y posible evolución de compañeros.
+- Balance de daño, resistencia y utilidad de cada tipo de compañero.
 - Habilidades específicas de los animales del domador.
 - Ventajas exactas del artesano.
 - Integración técnica con los mods y sistemas del modpack.

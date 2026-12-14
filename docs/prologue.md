@@ -13,7 +13,9 @@ El prólogo no cuenta como una etapa de la progresión principal.
 - La estructura permanece en el mundo para que futuros jugadores puedan completar el prólogo.
 - La mazmorra debe estar protegida frente a la destrucción o alteración que impida su funcionamiento, sin bloquear las interacciones necesarias para completarla.
 - El jugador nuevo no puede salir de la mazmorra hasta derrotar al jefe del prólogo.
-- Tras completar el prólogo, su punto de aparición pasa a ser la ciudad.
+- Al derrotar al jefe se abre un portal o salida que transporta al jugador a la ciudad; no es una puerta de viaje de ida y vuelta.
+- Al completar el prólogo, la ciudad pasa a ser el punto de reaparición predeterminado del jugador. El punto se establece en una zona designada de la ciudad.
+- Si el jugador no tiene un punto de reaparición personal válido, reaparecerá en la ciudad.
 
 ## Encuentro con el jefe
 
@@ -30,7 +32,7 @@ Un jugador que todavía no haya completado el prólogo puede solicitar ayuda des
 - La solicitud puede ser aceptada voluntariamente por un jugador que ya haya completado el prólogo.
 - Al aceptar, el veterano es transportado a la mazmorra para ayudar.
 - El veterano puede participar en el combate, aconsejar o prestar otro tipo de ayuda.
-- El veterano puede abandonar la mazmorra cuando quiera utilizando su objeto de retorno a la ciudad.
+- El veterano puede abandonar la mazmorra cuando quiera utilizando la Piedra Hogar, que siempre lo transporta a la ciudad. La Piedra Hogar registra el lugar desde el que se utilizó para permitir un regreso posterior mediante un objeto de retorno al último origen.
 - La salida del veterano no debe cancelar por sí misma el encuentro ni impedir que los jugadores nuevos continúen.
 
 ## Decisiones técnicas pendientes
@@ -39,8 +41,19 @@ Un jugador que todavía no haya completado el prólogo puede solicitar ayuda des
 - Determinar qué estadísticas y mecánicas cambian según el tamaño del grupo, y establecer sus límites.
 - Definir cómo se activa, mantiene y finaliza el encuentro si todos los jugadores salen de la sala.
 - Diseñar el sistema de solicitudes de ayuda, su visibilidad y la aceptación por parte de veteranos.
-- Implementar el transporte de los veteranos y comprobar cómo interactúa con el objeto de retorno.
+- Implementar el transporte de los veteranos y comprobar cómo interactúa con la Piedra Hogar y el retorno al último origen.
 - Registrar de forma fiable la finalización individual del prólogo y actualizar el punto de aparición.
 - Definir las protecciones de la estructura y las interacciones permitidas.
 
 Estos detalles quedan abiertos para la fase de implementación y pruebas; no se fijan valores numéricos ni soluciones técnicas en esta etapa.
+
+
+## Reaparición y retorno después del prólogo
+
+- Las camas conservan su funcionamiento vanilla: pueden establecer puntos de reaparición personales sin nuevas restricciones de Crystalfall.
+- Si una cama deja de existir o su punto deja de ser válido, se aplica el comportamiento habitual de Minecraft y el jugador vuelve al punto predeterminado de Crystalfall, situado en la ciudad.
+- La Piedra Hogar siempre transporta a la ciudad; no permite configurar otro destino.
+- Cada uso de la Piedra Hogar guarda o reemplaza el último origen del jugador (dimensión y coordenadas X/Y/Z).
+- Un objeto o consumible de retorno permite volver a ese último origen y puede reutilizarse. El registro permanece hasta que otro uso de la Piedra Hogar lo reemplaza.
+- El objeto de retorno no funciona si el jugador todavía no tiene un origen registrado. Estos objetos se prevén para etapas posteriores y tendrán un coste elevado; su obtención y balance están pendientes.
+- No se necesita un objeto separado para salir del prólogo: la salida es el portal que transporta a la ciudad.

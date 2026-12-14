@@ -8,7 +8,7 @@ Su objetivo principal será alcanzar y destruir el cristal situado en el centro 
 
 Este sistema busca convertir la defensa de la ciudad en una actividad importante durante toda la campaña, dando utilidad a las construcciones defensivas, los NPC, las caravanas y la cooperación entre jugadores.
 
-La dificultad de cada raid dependerá de la etapa actual de la campaña.
+La dificultad de cada raid dependerá de la etapa global de la campaña en el momento en que comienza.
 
 ## 2. Anuncio y preparación
 
@@ -42,7 +42,8 @@ Las raids podrán ocurrir desde las primeras etapas de la campaña. Su aparició
 - Después de la primera raid, las siguientes aparecerán de forma aleatoria.
 - No existe un periodo de descanso obligatorio entre raids.
 - Puede comenzar una nueva raid aunque otra siga activa.
-- Cada raid conserva la dificultad correspondiente a la etapa actual de la campaña.
+- Cada raid conserva la dificultad correspondiente a la etapa global en la que comenzó, aunque la campaña avance mientras siga activa. Las raids nuevas utilizan la etapa global vigente al aparecer.
+- La etapa de aparición debe poder identificarse durante toda la vida de la raid; no se reajustan retroactivamente enemigos, estadísticas ni recompensas.
 - La coincidencia de varias raids no aumenta automáticamente la fuerza individual de cada una.
 
 ### Independencia de eventos y caravanas
@@ -75,11 +76,9 @@ La raid no consistirá únicamente en eliminar enemigos que aparecen alrededor d
 
 El objetivo de las fuerzas hostiles será alcanzar y dañar el cristal central.
 
-El cristal tendrá una gran cantidad de vida, pero podrá recibir daño de manera normal.
+El cristal no tendrá una barra de vida ni un valor de integridad independiente. Cada golpe que reciba reducirá directamente el tiempo restante del mundo en función del daño real final que haya recibido. La equivalencia numérica entre daño y tiempo queda pendiente de balance.
 
-No contará con una barrera invulnerable ni dependerá de una protección física propia para evitar los ataques.
-
-Cada vez que los enemigos consigan dañarlo, se reducirá el tiempo restante del mundo.
+No se ha definido un sistema de reparación del cristal. La defensa consiste en impedir que los invasores lo alcancen y dañen.
 
 Si una incursión es detenida antes de que los enemigos dañen el cristal, no se perderá tiempo restante.
 
@@ -183,3 +182,24 @@ La defensa tendrá dos resultados principales:
 - Consecuencias de las pérdidas de habitantes y caravanas.
 - Límites técnicos de entidades y eventos simultáneos.
 - Compatibilidad con los mods de combate, estructuras y entidades.
+
+
+## 12. Seguimiento y persistencia de raids
+
+Cada raid activa tendrá una identidad propia para distinguir eventos simultáneos. Crystalfall conservará únicamente la información necesaria para coordinarla: identificador, estado, etapa global en la que apareció, zona de aparición, objetivo (el cristal), cantidad inicial de enemigos y seguimiento de las entidades asociadas. No se duplicarán datos que Minecraft ya guarda para cada entidad, como posición, vida o inventario.
+
+Las entidades participantes deberán poder identificarse como integrantes de una raid desde el inicio. El seguimiento debe detectar tanto muertes normales como eliminaciones externas o desapariciones (por ejemplo, intervenciones administrativas), para evitar que una raid quede activa indefinidamente cuando ya no quedan enemigos asociados.
+
+Si no queda ninguna entidad asociada, la raid termina inmediatamente. Al eliminarse más del 50 % de las entidades iniciales, se habilita la posibilidad de rendición. Si después de habilitarla transcurre el periodo definido sin nuevas eliminaciones, las entidades restantes se rinden o desaparecen y la raid termina. No habrá una animación de retirada. El periodo exacto y el comportamiento preciso de su reinicio ante nuevas eliminaciones quedan pendientes de cerrar.
+
+Los datos de una raid se conservan mientras esté activa y se eliminan al finalizar. No se ha definido un historial permanente de raids completadas.
+
+## 13. Pausa y carga del mundo
+
+El mundo se pausa cuando no hay jugadores conectados: no avanzan raids, temporizadores ni otros eventos. Al volver a entrar un jugador, continúan desde el estado anterior. Si los chunks de una zona se descargan, las entidades dejan de simularse y continúan cuando los chunks vuelven a cargarse; se aprovechará la persistencia normal de Minecraft en lugar de crear una simulación paralela de enemigos fuera de los chunks cargados.
+
+## 14. Aspectos pendientes añadidos
+
+- Equivalencia entre daño real recibido por el cristal y tiempo restante perdido.
+- Duración del periodo de rendición y regla exacta de reinicio del temporizador.
+- Detalles de identificación y seguimiento de entidades asociadas a cada raid.

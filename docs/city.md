@@ -14,12 +14,9 @@ Su estructura será estable y estará definida desde el principio. La progresió
 
 Después de completar el prólogo, los jugadores llegarán a la ciudad.
 
-Un NPC recibirá al jugador y le entregará:
+Un NPC recibirá al jugador y le entregará una herramienta que permitirá reclamar una parcela de terreno como propiedad.
 
-- Un objeto que permitirá regresar a la ciudad desde el exterior.
-- Un objeto que permitirá reclamar una parcela de terreno como propiedad.
-
-La ciudad será el segundo punto de aparición de los jugadores después de completar la mazmorra inicial.
+La salida del prólogo transporta al jugador a la ciudad. Desde ese momento, la ciudad será su punto de reaparición predeterminado, establecido en una zona designada. No se entrega un objeto de retorno del prólogo: la Piedra Hogar será un sistema separado y siempre transportará a la ciudad.
 
 ## 3. Estructura de la ciudad
 
@@ -67,11 +64,9 @@ Los detalles de las incursiones se documentarán en el documento correspondiente
 
 ## 5. Parcelas de los jugadores
 
-Cada jugador podrá reclamar una parcela dentro de la ciudad.
+La ciudad tendrá parcelas predefinidas con límites establecidos; no se reclamará cualquier terreno libre de manera arbitraria. Cada jugador podrá comprar una parcela disponible y reclamarla mediante la herramienta correspondiente. La propiedad quedará asociada al UUID del jugador.
 
-Las parcelas serán individuales y estarán protegidas.
-
-Si un jugador necesita más espacio, podrá comprar otra parcela libre mediante un precio fijo.
+Las parcelas serán individuales y estarán protegidas. Si un jugador necesita más espacio, podrá comprar otra parcela disponible mediante el precio establecido.
 
 También podrá construir bases fuera de la ciudad, aunque estas no tendrán protección automática.
 
@@ -142,6 +137,10 @@ No todos los NPC estarán disponibles desde el inicio.
 
 No existirá un sistema de amistad o afinidad con los habitantes.
 
+La prosperidad global solo permitirá atraer a dos NPC concretos; sus identidades y umbrales quedan pendientes. Los demás NPC tendrán métodos propios de incorporación, como rescates, entregas, materiales o hitos. La prosperidad no desbloqueará directamente instalaciones ni servicios.
+
+Si un NPC muere o queda derrotado durante una raid, dejará de estar disponible temporalmente y reaparecerá automáticamente después de un periodo razonable. Conservará su identidad, profesión y desbloqueos; no será necesario repetir su misión de incorporación. El temporizador de reaparición se detendrá cuando no haya jugadores conectados. La duración exacta y las condiciones de reaparición quedan pendientes.
+
 ## 8. Evolución visual de la ciudad
 
 La ciudad conservará su distribución original, pero algunos establecimientos podrán cambiar según el progreso de los jugadores.
@@ -153,6 +152,8 @@ Por ejemplo:
 - Una instalación cerrada podrá habilitarse después de completar sus requisitos.
 
 El objetivo es que el progreso de los jugadores tenga una representación visual dentro de la ciudad.
+
+Los edificios e instalaciones podrán existir físicamente desde el inicio aunque estén dañados, vacíos, cerrados o todavía sin un NPC responsable. Debe distinguirse entre el estado físico de una instalación y la presencia/disponibilidad de su NPC o servicio. No es necesario guardar estados redundantes si pueden deducirse de otros datos.
 
 No se pretende reconstruir o reorganizar toda la ciudad dinámicamente.
 
@@ -190,9 +191,21 @@ Los siguientes elementos todavía requieren investigación o decisiones posterio
 - Dimensiones y distribución exacta de la ciudad.
 - Dimensiones y límites de las parcelas.
 - Sistema de protección de propiedades.
-- Funcionamiento del objeto de retorno.
+- Implementación de la Piedra Hogar y del objeto de retorno al último origen (detallados en `player-data.md`).
 - Sistema técnico para restaurar edificios y cambiar sus estructuras.
 - Comportamiento y protección de los NPC.
 - Consecuencias de la muerte de un NPC.
 - Distribución definitiva de los establecimientos.
 - Implementación de las instalaciones desbloqueables.
+
+## 12. Estado de instalaciones y NPC
+
+Los edificios e instalaciones reservados pueden estar dañados, vacíos, cerrados o preparados para recibir un NPC antes de ser funcionales. La llegada de un habitante y la disponibilidad de un servicio son conceptos relacionados, pero no necesariamente el mismo estado. Se registrará únicamente la información necesaria para restaurar la instalación, identificar al NPC y determinar si el servicio está disponible; se evitarán indicadores duplicados que puedan calcularse.
+
+Los NPC que reaparezcan después de una derrota temporal conservan su identidad, profesión y desbloqueos. Su temporizador se pausa cuando el mundo está sin jugadores conectados.
+
+## 13. Propiedad y venta de parcelas
+
+Las parcelas disponibles son predefinidas y tienen una ubicación y límites propios. El registro compartido del mundo debe identificar cada parcela, su propietario (UUID), su estado y los permisos/protecciones aplicables. El jugador conserva únicamente referencias a las parcelas que posee.
+
+Un propietario podrá poner su parcela a la venta y establecer libremente el precio. La compraventa se realizará mediante el sistema de comercio y deberá transferir el dinero y la propiedad como una única operación: si una parte falla, no debe producirse una transferencia parcial ni pérdida o duplicación de dinero. La implementación de la protección podrá apoyarse en un mod externo, pero la propiedad y la transacción deberán integrarse de forma fiable con Crystalfall.

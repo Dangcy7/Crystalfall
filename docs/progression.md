@@ -62,11 +62,11 @@ Los valores numéricos de estos límites todavía no están definidos.
 
 ## 3. Desbloqueos globales
 
-Los principales hitos de campaña son compartidos por todos los jugadores.
+Los principales hitos de campaña son compartidos por todos los jugadores. La etapa global no se guardará como un contador independiente: se determinará a partir de los hitos y desbloqueos globales permanentes que ya se hayan alcanzado.
 
-Cuando un jugador derrota a un jefe que desbloquea un material o sistema, todos los integrantes del mundo obtienen acceso a ese desbloqueo.
+Cuando un jugador derrota por primera vez a un jefe que desbloquea un material o sistema, todos los integrantes del mundo obtienen ese desbloqueo. El hito se registra de forma permanente y no vuelve a activarse ni duplica desbloqueos si el jefe es derrotado nuevamente. Los jefes podrán repetirse y sus derrotas posteriores podrán entregar botín o experiencia normal.
 
-No será necesario que cada jugador repita individualmente los mismos jefes.
+No será necesario que cada jugador repita individualmente los mismos jefes. No se registrará por ahora la participación ni la cantidad de derrotas personales de cada jugador.
 
 ### Restricciones de materiales
 
@@ -174,6 +174,10 @@ Las profesiones no sustituyen los hitos globales ni permiten saltarse los desblo
 
 Los detalles específicos de cada profesión se encuentran en `professions.md`.
 
+### Incorporación de nuevos jugadores a un mundo avanzado
+
+Un jugador que se incorpore cuando el mundo ya haya avanzado recibirá los desbloqueos globales que el mundo tenga activos, pero comenzará con nivel general 0, nivel de profesión 0, sin dinero inicial y sin equipamiento inicial. Deberá completar su propio prólogo. Después podrá utilizar equipamiento cuyo desbloqueo global ya esté disponible, siempre que cumpla los requisitos individuales del objeto. La ciudad compartida y los servicios ya desbloqueados estarán disponibles para él.
+
 ## 6. Principios de diseño
 
 La progresión debe respetar los siguientes principios:
@@ -204,3 +208,7 @@ Los siguientes puntos todavía necesitan decisiones y especificaciones:
 - Relación detallada entre nivel general y nivel de profesión.
 
 Estos aspectos se definirán durante el diseño detallado y el balance del modpack.
+
+## 8. Registro de hitos globales
+
+El mundo conservará los hitos permanentes necesarios para determinar sus desbloqueos y etapa global: primeras derrotas de los jefes que habilitan materiales, apertura de dimensiones y demás hitos principales de campaña, incluido el inicio del colapso. La etapa global se calcula a partir de esos hitos y no se almacena como un segundo valor independiente. El acceso al End es global: una vez que los ojos especiales activan el portal, permanece disponible para todos; no se registra un permiso individual de acceso si el propio portal ya representa ese estado.

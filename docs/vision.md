@@ -1,8 +1,8 @@
-# Modpack-2026 — Visión del proyecto
+# Crystalfall: The Last Bastion — Visión del proyecto
 
 ## 1. Descripción general
 
-Modpack-2026 es un proyecto de modpack cooperativo de Minecraft 1.20.1 Forge, diseñado para ofrecer una experiencia RPG de aventura, exploración, progresión y supervivencia compartida.
+Crystalfall: The Last Bastion es un proyecto de modpack cooperativo de Minecraft 1.20.1 Forge, diseñado para ofrecer una experiencia RPG de aventura, exploración, progresión y supervivencia compartida.
 
 El proyecto busca construir un mundo persistente en el que los jugadores puedan explorar regiones, descubrir estructuras, enfrentarse a jefes, desarrollar profesiones, comerciar y contribuir al crecimiento de una ciudad central.
 
@@ -125,11 +125,15 @@ El desarrollo del modpack seguirá estos principios:
 
 El proyecto se desarrollará progresivamente.
 
+El repositorio reúne el modpack y el mod propio Crystalfall. El mod propio funcionará como núcleo para coordinar las mecánicas particulares que no puedan resolverse adecuadamente mediante mods existentes, configuración o KubeJS. No pretende reemplazar todos los mods ni implementar cada sistema desde cero.
+
+Algunos sistemas podrán desarrollarse como mods independientes. En particular, el sistema de caravanas será un mod separado, capaz de funcionar sin Crystalfall. Una integración entre ambos podrá añadirse cuando sea necesaria, pero Crystalfall no administrará directamente el estado interno de las caravanas ni dependerá de ese mod para funcionar.
+
 No todas las ideas estarán presentes desde la primera versión. Se priorizarán los sistemas necesarios para tener una experiencia jugable y estable.
 
 Se buscará aprovechar mods existentes cuando resuelvan correctamente una necesidad. KubeJS permitirá realizar configuraciones y personalizaciones, mientras que un mod propio podrá cubrir mecánicas específicas que requieran mayor control.
 
-La selección definitiva de mods, las implementaciones técnicas y los valores de balance se documentarán conforme avance el desarrollo.
+La selección definitiva de mods, las implementaciones técnicas y los valores de balance se documentarán conforme avance el desarrollo. El trabajo seguirá este orden: consolidar el diseño, investigar herramientas y compatibilidad, definir arquitectura e implementar gradualmente. Las decisiones de diseño no se limitarán anticipadamente por una herramienta concreta.
 
 ## 12. Estado del documento
 

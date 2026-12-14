@@ -83,9 +83,11 @@ Las existencias y el presupuesto se repondrán completamente y de golpe. Todos l
 
 ### Caravanas
 
-Las caravanas pueden ofrecer mercancías y condiciones comerciales que difieren entre una caravana y otra, con preferencias según su especialidad. Estas condiciones no fluctuarán dinámicamente durante la existencia de una caravana. Podrán comprar determinadas categorías de objetos en mayores cantidades. Sus presupuestos podrán ser superiores o inferiores a los de los comerciantes habituales de la ciudad, según el tipo de caravana. También podrán ofrecer mejores precios de forma moderada.
+El sistema de caravanas será desarrollado como un mod independiente, capaz de funcionar sin Crystalfall. Ese mod administrará sus propias apariciones, entidades, inventarios, presupuestos y condiciones comerciales; Crystalfall no guardará ni administrará directamente esos estados.
 
-Las caravanas no repondrán sus existencias ni su presupuesto.
+Desde el punto de vista del diseño económico, las caravanas podrán ofrecer mercancías y condiciones comerciales diferentes según su especialidad. Estas condiciones permanecerán estables durante la existencia de cada caravana. Podrán comprar determinadas categorías de objetos en mayores cantidades. Sus presupuestos podrán ser superiores o inferiores a los de los comerciantes habituales de la ciudad, según el tipo de grupo, y podrán ofrecer mejores precios de forma moderada. No repondrán existencias ni presupuesto.
+
+La integración con la economía de Crystalfall será opcional y deberá establecer un intercambio fiable de información/transacciones, sin convertir al mod de caravanas en una dependencia obligatoria de Crystalfall.
 
 ### Precios
 
@@ -99,7 +101,7 @@ Los objetos y servicios más costosos aparecerán en etapas posteriores, manteni
 
 ### Relación comercial
 
-Cada comerciante registrará por separado las ventas realizadas por cada jugador. Solo las ventas del jugador aumentarán su progreso; las compras no aumentarán la relación comercial.
+Cada comerciante permanente de la ciudad registrará por separado las ventas realizadas por cada jugador. Solo las ventas del jugador aumentarán su progreso; las compras no aumentarán la relación comercial. No se guardará relación comercial ni historial permanente con caravanas, porque cada aparición es temporal e independiente.
 
 El progreso será acumulativo y permanente. Al alcanzar ciertos umbrales, el jugador desbloqueará descuentos permanentes con ese comerciante. Los valores de los umbrales y los descuentos quedan pendientes.
 
@@ -140,9 +142,9 @@ No se establece que todos los servicios deban cobrar por cada utilización.
 
 ## 6. Parcelas y propiedad
 
-Cada jugador recibirá una parcela inicial protegida dentro de la ciudad.
+Las parcelas de la ciudad son predefinidas. El jugador podrá comprar una parcela disponible y reclamarla con la herramienta correspondiente; la propiedad se asociará a su UUID. Si necesita más espacio, podrá comprar otra parcela disponible mediante el precio establecido.
 
-Si necesita más espacio, podrá comprar otra parcela libre mediante un precio fijo.
+El propietario podrá poner una parcela a la venta y fijar libremente su precio. La compraventa se gestionará automáticamente desde la interfaz comercial: el comprador paga, el vendedor recibe el importe y la propiedad cambia al comprador. La operación debe ser atómica: si no puede completarse íntegramente, no se transfiere ni el dinero ni la propiedad. El registro de propiedad será responsabilidad de Crystalfall, mientras que la protección de bloques podrá apoyarse en un mod externo si existe una integración fiable.
 
 También podrá construir bases fuera de la ciudad, aunque estas no tendrán protección automática.
 
@@ -215,7 +217,7 @@ Los encargos relacionados con caravanas quedan pendientes para una versión post
 
 La prosperidad es un contador global del gasto válido realizado en la economía. Incluye el gasto en comercios de la ciudad y de las caravanas.
 
-Su única función será alcanzar umbrales que permitan atraer NPC. Los umbrales quedan pendientes.
+Su única función será alcanzar umbrales que permitan atraer a dos NPC concretos de la ciudad; sus identidades y umbrales quedan pendientes. Aumentará exclusivamente mediante compras realizadas por jugadores a comerciantes permanentes de la ciudad y a caravanas. Las ventas de jugadores a NPC no aumentan la prosperidad. La contabilización de compras a caravanas requerirá una integración opcional con el mod independiente de caravanas.
 
 ## 10. Principios de diseño
 
@@ -252,3 +254,8 @@ Los siguientes puntos todavía no tienen una definición definitiva:
 - Implementación de las ventajas económicas de la profesión Comerciante y su combinación con los modificadores de los NPC.
 
 Estos aspectos se definirán durante el desarrollo y las pruebas del modpack.
+
+
+## 12. Límites de responsabilidad del mod de caravanas
+
+Crystalfall no almacenará registros de caravanas, sus integrantes, rutas, mercancías, presupuestos, relaciones ni estados de aparición/desaparición. Cada aparición será única y temporal; cuando el mod de caravanas elimine un grupo al concluir su visita o viaje, no quedará historial comercial persistente en Crystalfall. La única información que Crystalfall necesita para su economía es el resultado de las transacciones válidas y, cuando exista integración, el importe de las compras que deban contribuir a la prosperidad global.

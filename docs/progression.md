@@ -2,7 +2,7 @@
 
 ## 1. Visión general
 
-La progresión de Modpack-2026 está diseñada para guiar a los jugadores a través de distintas etapas de desarrollo del mundo.
+La progresión de Crystalfall está diseñada para guiar a los jugadores a través de distintas etapas de desarrollo del mundo.
 
 El avance no depende exclusivamente del combate. Los jugadores pueden progresar mediante exploración, fabricación, agricultura, cocina, comercio y otras actividades.
 

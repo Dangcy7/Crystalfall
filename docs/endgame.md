@@ -123,6 +123,11 @@ Después de una derrota, los jugadores normales podrán entrar únicamente en un
 - Reconstrucción después de sobrevivir.
 - Bloqueo técnico del mundo después de la derrota.
 - Presentación del resultado final de la campaña.
+- Duración del periodo de preparación y cantidad, composición y ritmo de las oleadas previas al jefe.
+- Comportamiento de selección de amenazas y reanudación del avance del jefe.
+- Presentación de la victoria mediante diálogos o animaciones de NPC.
+- Implementación del modo de observación y del acceso administrativo.
+- Protección del bloqueo frente a reconexiones y reinicios.
 
 ## 10. Persistencia y estado del evento
 
@@ -131,12 +136,3 @@ El tiempo restante del mundo es el dato canónico durante la campaña. Al llegar
 El jefe final conserva su estado de entidad mediante Minecraft. La victoria se determina cuando su vida llega a cero antes de alcanzar el punto de pérdida; la derrota ocurre cuando alcanza ese punto. No se crearán contadores o banderas redundantes si pueden derivarse de esos estados, salvo que las pruebas técnicas demuestren que hace falta un marcador persistente para impedir repetir el resultado o eludir el bloqueo.
 
 La victoria permite continuar jugando. La derrota conserva el mundo y limita el acceso normal al modo de observación. El acceso administrativo queda reservado para mantenimiento, inspección o recuperación. Estas restricciones son decisiones de diseño pendientes de implementación y pruebas, no características ya disponibles.
-
-## 11. Aspectos pendientes añadidos
-
-- Duración del periodo de preparación.
-- Número, composición y ritmo de las oleadas previas al jefe.
-- Comportamiento de selección de amenazas y reanudación del avance del jefe.
-- Presentación de la victoria mediante diálogos o animaciones de NPC.
-- Modo de observación tras la derrota y acceso administrativo.
-- Protección del bloqueo frente a reconexiones y reinicios.

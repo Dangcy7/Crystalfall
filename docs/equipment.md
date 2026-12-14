@@ -81,8 +81,6 @@ Reglas:
 - Si se destruye o desaparece definitivamente, se considera perdida para siempre.
 - Una vez perdida definitivamente, no volverá a generarse ni podrá reemplazarse durante esa partida.
 
-El mundo deberá llevar un registro que impida generar una segunda copia, incluso después de cambiar de propietario o perderse el objeto.
-
 ## 5. Obtención y progresión de armaduras
 
 Las armaduras podrán aparecer en cofres y botines del mundo hasta la rareza Mítica. La rareza Legendaria solo podrá obtenerse mediante reforja.
@@ -191,7 +189,7 @@ No se desarrollará hasta que las mecánicas principales de equipamiento estén 
 - Estadísticas concretas de cada arma y armadura.
 - Catálogo completo y clasificación individual del equipamiento vanilla y de mods.
 - Distribución de armas por rareza y sus fuentes de obtención.
-- Diseño de cada fuente exclusiva de las armas Únicas y registro técnico de copias.
+- Diseño de cada fuente exclusiva de las armas Únicas.
 - Materiales, cantidades y combinaciones de reforja.
 - Porcentajes de probabilidad de cada resultado y efecto numérico de la profesión Artesano.
 - Requisitos de desbloqueo individuales para cada objeto.

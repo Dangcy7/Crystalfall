@@ -63,51 +63,45 @@ La venta de animales vivos queda fuera del alcance inicial.
 
 Los comerciantes serán la principal vía para comprar y vender objetos.
 
-### Comerciantes de ciudad
+### Interfaz de comercio
 
-Cada comerciante tendrá:
+El jugador abrirá el comercio interactuando directamente con el NPC. Se utilizará una interfaz propia inspirada en RimWorld, desde la que se podrán preparar compras y ventas de varios artículos en una sola operación.
 
-- Una lista fija de objetos que compra.
-- Una lista fija de objetos que vende.
-- Precios establecidos.
-- Cantidades limitadas de compra y venta.
-- Reposición periódica de inventario y presupuesto.
+Las cantidades podrán ajustarse mediante flechas. Preparar cambios en la interfaz o cancelar la operación no modificará los inventarios ni el dinero.
+
+Al confirmar, el sistema volverá a comprobar que el jugador dispone del dinero y los objetos necesarios, y que el comerciante conserva las existencias y el presupuesto necesarios. Si alguna condición ya no se cumple, se cancelará la operación completa: no se ejecutará una transacción parcial ni se modificarán inventarios o dinero.
+
+La lista de venta del jugador mostrará únicamente los objetos que el comerciante acepta comprar.
+
+### Comerciantes permanentes de la ciudad
+
+Cada comerciante de ciudad tendrá un catálogo fijo y especializado, compuesto por una lista de objetos que vende y otra de objetos que acepta comprar. Sus existencias de venta y su presupuesto de compra serán independientes y limitados.
 
 Los objetos comprados a los jugadores se convertirán directamente en dinero. No se almacenarán para aparecer posteriormente en el inventario comercial.
 
-El inventario de venta y el presupuesto de compra funcionarán de forma independiente.
-
-Los comerciantes de ciudad tendrán una capacidad económica menor que las grandes caravanas.
-
-### Presupuesto dinámico
-
-Los comerciantes tendrán recursos económicos limitados, pero podrán recuperarlos con el tiempo.
-
-No se busca que sus fondos se agoten permanentemente.
+Las existencias y el presupuesto se repondrán completamente y de golpe. Todos los comerciantes de ciudad compartirán el mismo intervalo fijo de reposición. No se busca que sus fondos se agoten permanentemente.
 
 ### Caravanas
 
-Las caravanas tendrán preferencias comerciales según su especialidad.
+Las caravanas pueden ofrecer mercancías y condiciones comerciales que difieren entre una caravana y otra, con preferencias según su especialidad. Estas condiciones no fluctuarán dinámicamente durante la existencia de una caravana. Podrán comprar determinadas categorías de objetos en mayores cantidades. Sus presupuestos serán superiores a los de los comerciantes habituales de la ciudad y podrán ofrecer mejores precios de forma moderada.
 
-Podrán:
-- Comprar determinadas categorías de objetos en mayores cantidades.
-- Ofrecer precios algo mejores por productos que les interesen.
-- Tener mayor capacidad adquisitiva que los comerciantes habituales de la ciudad.
-
-Las diferencias de precios serán moderadas para evitar desequilibrios.
+Las caravanas no repondrán sus existencias ni su presupuesto.
 
 ### Precios
 
-Cada objeto tendrá un valor base fijo durante toda la campaña.
+Cada objeto tendrá un precio base fijo durante toda la campaña. El comerciante aplicará sus propios modificadores según si compra el objeto al jugador o se lo vende. Los comerciantes de ciudad mantendrán condiciones y precios fijos; cada caravana tendrá sus propias condiciones comerciales.
 
-El precio final podrá variar moderadamente según:
-- El tipo de comerciante.
-- La especialidad comercial.
-- La profesión del jugador, especialmente Comerciante.
+La profesión Comerciante podrá otorgar ventajas económicas. Su implementación y cómo se combinará con los modificadores de los NPC quedan pendientes.
 
-No se utilizará un sistema complejo de oferta y demanda ni se reducirá automáticamente el valor de los objetos conforme avance la campaña.
+Los descuentos por cliente frecuente se aplicarán aparte de esos modificadores: se desbloquearán de forma permanente al alcanzar umbrales de ventas individuales con un comerciante. No habrá precios dinámicos de oferta y demanda ni cambios automáticos del precio base conforme avance la campaña.
 
 Los objetos y servicios más costosos aparecerán en etapas posteriores, manteniendo la utilidad del dinero durante toda la progresión.
+
+### Relación comercial
+
+Cada comerciante registrará por separado las ventas realizadas por cada jugador. Solo las ventas del jugador aumentarán su progreso; las compras no aumentarán la relación comercial.
+
+El progreso será acumulativo y permanente. Al alcanzar ciertos umbrales, el jugador desbloqueará descuentos permanentes con ese comerciante. Los valores de los umbrales y los descuentos quedan pendientes.
 
 ## 5. Gastos y servicios
 
@@ -219,16 +213,9 @@ Los encargos relacionados con caravanas quedan pendientes para una versión post
 
 ## 9. Prosperidad de la ciudad
 
-La actividad económica colectiva permitirá desbloquear nuevas instalaciones de la ciudad.
+La prosperidad es un contador global del gasto válido realizado en la economía. Incluye el gasto en comercios de la ciudad y de las caravanas.
 
-Se contempla utilizar el gasto acumulado de los jugadores en comercios de ciudad y caravanas como indicador de prosperidad.
-
-Entre los desbloqueos previstos se encuentran:
-
-- Casino.
-- Gremio.
-
-Todavía no se han definido los valores necesarios ni si ambos servicios utilizarán el mismo requisito.
+Su única función será alcanzar umbrales que permitan atraer NPC. Los umbrales quedan pendientes.
 
 ## 10. Principios de diseño
 
@@ -237,7 +224,11 @@ La economía seguirá estos principios:
 - El comercio será la principal fuente de ingresos.
 - El dinero conservará su utilidad durante toda la campaña.
 - Los precios base de los objetos no cambiarán según la etapa.
-- Los comerciantes tendrán capacidades económicas e inventarios limitados.
+- Los comerciantes de ciudad tendrán catálogos fijos y especializados, con existencias y presupuestos limitados e independientes.
+- Los comerciantes de ciudad compartirán un intervalo fijo de reposición completa.
+- Las caravanas tendrán presupuestos superiores y podrán ofrecer mejores precios moderados, sin reposición de existencias ni presupuesto.
+- Los descuentos por relación comercial dependerán de las ventas acumuladas de cada jugador con cada comerciante.
+- La prosperidad global solo servirá para alcanzar umbrales que permitan atraer NPC.
 - Los servicios podrán requerir dinero, materiales o ambos.
 - La muerte tendrá consecuencias económicas proporcionales al dinero transportado.
 - Se priorizará reutilizar mods existentes antes de desarrollar sistemas propios.
@@ -248,13 +239,16 @@ La economía seguirá estos principios:
 Los siguientes puntos todavía no tienen una definición definitiva:
 
 - Tamaño máximo de las pilas de monedas.
-- Porcentajes concretos de precios y ventajas comerciales.
-- Frecuencia y cantidades de reposición de comerciantes.
-- Valores de los objetos y servicios.
+- Valores base de los objetos, modificadores de compra y venta, y magnitud de las ventajas de las caravanas.
+- Presupuestos de los comerciantes y cantidades iniciales de existencias.
+- Intervalo compartido de reposición de los comerciantes de ciudad.
+- Umbrales de ventas individuales y descuentos permanentes asociados.
+- Criterios exactos para contabilizar gasto válido y umbrales de prosperidad para atraer NPC.
+- Costes de los servicios.
 - Coste de las parcelas adicionales.
-- Condiciones económicas para desbloquear el casino y el gremio.
 - Recompensas y variedad definitiva de encargos.
 - Integración técnica de las monedas con el mod de tumbas.
-- Mecánicas y recompensas del casino.
+- Disponibilidad, mecánicas y recompensas del casino como contenido futuro.
+- Implementación de las ventajas económicas de la profesión Comerciante y su combinación con los modificadores de los NPC.
 
 Estos aspectos se definirán durante el desarrollo y las pruebas del modpack.

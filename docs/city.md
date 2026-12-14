@@ -64,19 +64,13 @@ Los detalles de las incursiones se documentarán en el documento correspondiente
 
 ## 5. Parcelas de los jugadores
 
-La ciudad tendrá parcelas predefinidas con límites establecidos; no se reclamará cualquier terreno libre de manera arbitraria. Cada jugador podrá comprar una parcela disponible y reclamarla mediante la herramienta correspondiente. La propiedad quedará asociada al UUID del jugador.
+Las parcelas de la ciudad son predefinidas y tienen límites establecidos; no se reclamará cualquier terreno libre de manera arbitraria. Cada jugador podrá adquirir una parcela disponible y utilizar la herramienta entregada al llegar a la ciudad para reclamarla. La propiedad quedará asociada a su UUID. La herramienta no crea parcelas ni permite reclamar terreno fuera del conjunto predefinido.
 
-Las parcelas serán individuales y estarán protegidas. Si un jugador necesita más espacio, podrá comprar otra parcela disponible mediante el precio establecido.
+Un propietario podrá publicar su parcela en venta y fijar libremente el precio. La compraventa se realizará automáticamente mediante el sistema económico: el comprador paga, el vendedor recibe el importe y la propiedad cambia al comprador. La operación debe ser atómica; si no puede completarse íntegramente, no se transfiere ni el dinero ni la propiedad. El registro de propiedad y la transacción corresponden a Crystalfall; la protección física podrá delegarse a un mod externo si ofrece una integración fiable.
 
-También podrá construir bases fuera de la ciudad, aunque estas no tendrán protección automática.
+Si necesita más espacio, el jugador podrá adquirir otra parcela disponible. También podrá construir bases fuera de la ciudad, aunque estas no tendrán protección automática.
 
-Durante la primera versión:
-
-- No existirán costes de mantenimiento.
-- No habrá sistemas complejos de ampliación.
-- No se establecerán costes adicionales por mejorar o decorar las propiedades.
-
-Las dimensiones, límites y funcionamiento técnico de las protecciones quedan pendientes.
+Durante la primera versión no existirán costes de mantenimiento ni sistemas complejos de ampliación. El precio de las parcelas adicionales, sus dimensiones y límites, y el método de protección quedan pendientes. La asignación o coste de la primera parcela también debe precisarse antes de implementar el sistema.
 
 ## 6. NPC y establecimientos
 
@@ -198,14 +192,3 @@ Los siguientes elementos todavía requieren investigación o decisiones posterio
 - Distribución definitiva de los establecimientos.
 - Implementación de las instalaciones desbloqueables.
 
-## 12. Estado de instalaciones y NPC
-
-Los edificios e instalaciones reservados pueden estar dañados, vacíos, cerrados o preparados para recibir un NPC antes de ser funcionales. La llegada de un habitante y la disponibilidad de un servicio son conceptos relacionados, pero no necesariamente el mismo estado. Se registrará únicamente la información necesaria para restaurar la instalación, identificar al NPC y determinar si el servicio está disponible; se evitarán indicadores duplicados que puedan calcularse.
-
-Los NPC que reaparezcan después de una derrota temporal conservan su identidad, profesión y desbloqueos. Su temporizador se pausa cuando el mundo está sin jugadores conectados.
-
-## 13. Propiedad y venta de parcelas
-
-Las parcelas disponibles son predefinidas y tienen una ubicación y límites propios. El registro compartido del mundo debe identificar cada parcela, su propietario (UUID), su estado y los permisos/protecciones aplicables. El jugador conserva únicamente referencias a las parcelas que posee.
-
-Un propietario podrá poner su parcela a la venta y establecer libremente el precio. La compraventa se realizará mediante el sistema de comercio y deberá transferir el dinero y la propiedad como una única operación: si una parte falla, no debe producirse una transferencia parcial ni pérdida o duplicación de dinero. La implementación de la protección podrá apoyarse en un mod externo, pero la propiedad y la transacción deberán integrarse de forma fiable con Crystalfall.

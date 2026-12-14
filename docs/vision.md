@@ -84,7 +84,7 @@ Los jugadores podrán vender recursos, comprar productos, aprovechar oportunidad
 
 La economía tendrá límites y reposiciones para evitar que el dinero se consiga de manera ilimitada mediante intercambios repetitivos.
 
-También se contempla que el gasto colectivo contribuya al desarrollo de la ciudad y al desbloqueo de nuevas instalaciones.
+El gasto colectivo válido en los comercios de la ciudad y las caravanas contribuirá a un contador global de prosperidad. Al alcanzar determinados umbrales, la prosperidad permitirá atraer nuevos NPC a la ciudad. No desbloqueará instalaciones ni servicios directamente.
 
 ## 8. Equipamiento y combate
 

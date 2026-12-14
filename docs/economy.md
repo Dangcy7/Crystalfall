@@ -142,13 +142,7 @@ No se establece que todos los servicios deban cobrar por cada utilización.
 
 ## 6. Parcelas y propiedad
 
-Las parcelas de la ciudad son predefinidas. El jugador podrá comprar una parcela disponible y reclamarla con la herramienta correspondiente; la propiedad se asociará a su UUID. Si necesita más espacio, podrá comprar otra parcela disponible mediante el precio establecido.
-
-El propietario podrá poner una parcela a la venta y fijar libremente su precio. La compraventa se gestionará automáticamente desde la interfaz comercial: el comprador paga, el vendedor recibe el importe y la propiedad cambia al comprador. La operación debe ser atómica: si no puede completarse íntegramente, no se transfiere ni el dinero ni la propiedad. El registro de propiedad será responsabilidad de Crystalfall, mientras que la protección de bloques podrá apoyarse en un mod externo si existe una integración fiable.
-
-También podrá construir bases fuera de la ciudad, aunque estas no tendrán protección automática.
-
-Durante la primera versión no existirán costes de mantenimiento ni sistemas complejos de ampliación de parcelas.
+Las parcelas y su propiedad se describen en `city.md` y `world-data.md`. Desde el punto de vista económico, su compra y compraventa utilizan la interfaz de comercio y deben ejecutarse como una operación atómica: el comprador paga, el vendedor recibe el importe y la propiedad cambia sin transferencias parciales. Crystalfall administra la propiedad y la transacción; la protección física podrá delegarse a un mod externo si ofrece una integración fiable. Los precios y demás condiciones pendientes se definirán antes de implementar el sistema.
 
 ## 7. Muerte y pérdida de dinero
 
@@ -202,22 +196,15 @@ No se busca crear misiones excesivamente elaboradas. Los encargos deben aportar 
 
 ### Progreso individual
 
-Los encargos serán individuales:
+Los encargos serán individuales: cada jugador tendrá sus propios encargos y progreso, y recibirá sus propias recompensas. Los jugadores podrán ayudarse a cumplir objetivos, pero el diseño inicial no permite compartir ni transferir encargos.
 
-- Cada jugador tendrá sus propios encargos.
-- El progreso de un jugador no modificará el de los demás.
-- Las recompensas serán individuales.
-- Los jugadores podrán ayudarse a completar objetivos.
-
-La entrega y recepción de recompensas se realizará directamente mediante el NPC correspondiente, cuando el encargo tenga una recompensa.
-
-Los encargos relacionados con caravanas quedan pendientes para una versión posterior.
+La entrega y recepción de recompensas se realizará mediante el NPC correspondiente, cuando el encargo tenga una recompensa. El progreso detallado se delegará al mod de misiones que se seleccione; Crystalfall no duplicará los datos que ese mod administre. La selección del mod y la integración quedan pendientes de investigación. Los encargos relacionados con caravanas se estudiarán en una versión posterior.
 
 ## 9. Prosperidad de la ciudad
 
-La prosperidad es un contador global del gasto válido realizado en la economía. Incluye el gasto en comercios de la ciudad y de las caravanas.
+La prosperidad es un contador global. Aumenta exclusivamente mediante compras realizadas por jugadores a comerciantes permanentes de la ciudad y a caravanas. Las ventas de jugadores a NPC no aumentan la prosperidad.
 
-Su única función será alcanzar umbrales que permitan atraer a dos NPC concretos de la ciudad; sus identidades y umbrales quedan pendientes. Aumentará exclusivamente mediante compras realizadas por jugadores a comerciantes permanentes de la ciudad y a caravanas. Las ventas de jugadores a NPC no aumentan la prosperidad. La contabilización de compras a caravanas requerirá una integración opcional con el mod independiente de caravanas.
+Su única función es alcanzar umbrales que permitan atraer a dos NPC concretos de la ciudad; sus identidades, umbrales y criterios exactos de contabilización quedan pendientes. Contabilizar compras a caravanas requerirá una integración opcional con el mod independiente de caravanas. La prosperidad no desbloquea instalaciones ni servicios.
 
 ## 10. Principios de diseño
 
@@ -256,6 +243,3 @@ Los siguientes puntos todavía no tienen una definición definitiva:
 Estos aspectos se definirán durante el desarrollo y las pruebas del modpack.
 
 
-## 12. Límites de responsabilidad del mod de caravanas
-
-Crystalfall no almacenará registros de caravanas, sus integrantes, rutas, mercancías, presupuestos, relaciones ni estados de aparición/desaparición. Cada aparición será única y temporal; cuando el mod de caravanas elimine un grupo al concluir su visita o viaje, no quedará historial comercial persistente en Crystalfall. La única información que Crystalfall necesita para su economía es el resultado de las transacciones válidas y, cuando exista integración, el importe de las compras que deban contribuir a la prosperidad global.

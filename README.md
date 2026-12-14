@@ -30,6 +30,7 @@ Las decisiones y el diseño de los sistemas se encuentran en la carpeta [`docs/`
 | Documento | Contenido |
 |---|---|
 | [Visión general](docs/vision.md) | Objetivos y dirección del proyecto. |
+| [Prólogo](docs/prologue.md) | Introducción jugable y llegada a la ciudad. |
 | [Progresión](docs/progression.md) | Etapas y desbloqueos de campaña. |
 | [Jefes](docs/bosses.md) | Diseño de los encuentros y jefes. |
 | [Profesiones](docs/professions.md) | Las seis especializaciones. |

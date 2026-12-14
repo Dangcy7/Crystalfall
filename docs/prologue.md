@@ -14,8 +14,11 @@ El prólogo no cuenta como una etapa de la progresión principal.
 - La mazmorra debe estar protegida frente a la destrucción o alteración que impida su funcionamiento, sin bloquear las interacciones necesarias para completarla.
 - El jugador nuevo no puede salir de la mazmorra hasta derrotar al jefe del prólogo.
 - Al derrotar al jefe se abre un portal o salida que transporta al jugador a la ciudad; no es una puerta de viaje de ida y vuelta.
-- Al completar el prólogo, la ciudad pasa a ser el punto de reaparición predeterminado del jugador. El punto se establece en una zona designada de la ciudad.
-- Si el jugador no tiene un punto de reaparición personal válido, reaparecerá en la ciudad.
+- Al completar el prólogo, la ciudad pasa a ser el punto de reaparición predeterminado del jugador, en una zona designada.
+- Las camas conservan su funcionamiento vanilla y pueden establecer puntos de reaparición personales sin restricciones adicionales de Crystalfall.
+- Si una cama deja de existir o su punto deja de ser válido, el jugador vuelve al punto predeterminado de Crystalfall, situado en la ciudad.
+- La Piedra Hogar siempre transporta a la ciudad y registra el último origen del jugador (dimensión y coordenadas X/Y/Z), reemplazando el registro anterior. Un objeto o consumible de retorno permite regresar a ese último origen y puede reutilizarse; no funciona si todavía no existe un origen registrado. Estos objetos se prevén para etapas posteriores y su obtención y balance están pendientes.
+- No se necesita un objeto separado para salir del prólogo: el portal de salida transporta directamente a la ciudad.
 
 ## Encuentro con el jefe
 
@@ -48,12 +51,3 @@ Un jugador que todavía no haya completado el prólogo puede solicitar ayuda des
 Estos detalles quedan abiertos para la fase de implementación y pruebas; no se fijan valores numéricos ni soluciones técnicas en esta etapa.
 
 
-## Reaparición y retorno después del prólogo
-
-- Las camas conservan su funcionamiento vanilla: pueden establecer puntos de reaparición personales sin nuevas restricciones de Crystalfall.
-- Si una cama deja de existir o su punto deja de ser válido, se aplica el comportamiento habitual de Minecraft y el jugador vuelve al punto predeterminado de Crystalfall, situado en la ciudad.
-- La Piedra Hogar siempre transporta a la ciudad; no permite configurar otro destino.
-- Cada uso de la Piedra Hogar guarda o reemplaza el último origen del jugador (dimensión y coordenadas X/Y/Z).
-- Un objeto o consumible de retorno permite volver a ese último origen y puede reutilizarse. El registro permanece hasta que otro uso de la Piedra Hogar lo reemplaza.
-- El objeto de retorno no funciona si el jugador todavía no tiene un origen registrado. Estos objetos se prevén para etapas posteriores y tendrán un coste elevado; su obtención y balance están pendientes.
-- No se necesita un objeto separado para salir del prólogo: la salida es el portal que transporta a la ciudad.

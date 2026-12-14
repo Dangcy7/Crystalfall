@@ -158,21 +158,19 @@ No se pretende reconstruir o reorganizar toda la ciudad dinámicamente.
 
 La implementación podrá utilizar estructuras o configuraciones predefinidas, según las posibilidades técnicas que encontremos.
 
-## 9. Prosperidad y nuevas instalaciones
+## 9. Prosperidad y contenido futuro
 
-La actividad económica colectiva permitirá desbloquear nuevas instalaciones.
-
-Entre las previstas se encuentran:
+La prosperidad global solo sirve para alcanzar umbrales que permiten atraer NPC a la ciudad. Los umbrales están pendientes y no determinan el desbloqueo de instalaciones.
 
 **Casino**
-- Se desbloqueará mediante la prosperidad económica de la ciudad.
+- Es contenido futuro.
+- Sus condiciones de desbloqueo están pendientes y no están asociadas a la prosperidad.
 
 **Gremio**
 - Permitirá acceder a encargos y actividades para los jugadores.
 - Tendrá un tablón de anuncios con encargos generados automáticamente.
 - Los encargos serán individuales.
-
-Los requisitos económicos exactos se encuentran documentados en `economy.md`.
+- Es contenido futuro; sus condiciones de desbloqueo están pendientes y no están asociadas a la prosperidad.
 
 ## 10. Principios de diseño
 
